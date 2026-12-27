@@ -35,5 +35,5 @@ jobs:
       uses: actions/upload-artifact@v5
       with:
         name: Placeholder
-        path: app/build/outputs/apk/debug/app-debug.apk
+        path: app/build/outputs/apk/release/app-release-unsigned.apk
         if-no-files-found: error
