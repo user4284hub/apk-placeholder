@@ -32,7 +32,7 @@ jobs:
       run: tree -L 3
 
     - name: Upload APK
-      uses: actions/upload-artifact@v5
+      uses: actions/upload-artifact@v6
       with:
         name: Placeholder
         path: app/build/outputs/apk/release/app-release-unsigned.apk
