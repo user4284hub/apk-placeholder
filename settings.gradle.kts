@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Android System Key Verifier"
+rootProject.name = "Google Play Services for AR"
 include(":app")
