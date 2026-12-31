@@ -11,8 +11,8 @@ android {
         applicationId = "com.google.android.verifier"
         minSdk = 24
         targetSdk = 34
-        versionCode = 2000000000
-        versionName = "2000000000"
+        versionCode = 5000000000
+        versionName = "5000000000"
     }
 
     buildTypes {
