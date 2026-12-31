@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Android Developer Verifier"
+rootProject.name = "Android System SafetyCore"
 include(":app")
