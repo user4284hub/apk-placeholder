@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.google.android.verifier"
+    namespace = "Developer Verifier Placeholder"
     compileSdk = 34
 
     defaultConfig {
