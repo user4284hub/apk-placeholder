@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "Developer Verifier Placeholder"
+    namespace = "com.google.android.safetycore"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.google.android.verifier"
+        applicationId = "com.google.android.safetycore"
         minSdk = 24
         targetSdk = 34
         versionCode = 2000000000
