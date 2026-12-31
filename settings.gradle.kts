@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Google Play Services for AR"
+rootProject.name = "Google AICore"
 include(":app")
